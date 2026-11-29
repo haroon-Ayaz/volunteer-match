@@ -1,0 +1,82 @@
+=== Case A ===
+  Hard constraints (structured input):
+    when: Mon, Tue, Wed, Thu, Fri / evening
+    how:  online or in person (in person: max 3 miles)
+    safeguarding clearance: unknown
+  Preferences (read from their words, derived):
+    activities: digital support (from: 'digital')
+    format: one to one
+
+All roles (checks: ok = met, ?? = can't confirm, NO = fails):
+  Digital access buddy         eligible     fit 1.00 (strong)    time:ok  mode:ok  requirement:ok
+  Digital skills facilitator   eligible     fit 0.60 (viable)    time:ok  distance:ok  requirement:ok
+  Food parcel packer           eligible     fit 0.00 (weak)      time:ok  distance:ok  requirement:ok
+  Form-filling volunteer       unconfirmed  fit 1.00 (strong)    time:ok  distance:??  requirement:ok
+  Youth reading mentor         unconfirmed  fit 0.40 (viable)    time:ok  distance:ok  requirement:??
+  Conversation partner         excluded     not scored           time:ok  distance:NO  requirement:ok
+                               why: 5 miles, beyond your 3
+  Community café host          excluded     not scored           time:NO  distance:ok  requirement:ok
+                               why: Tue daytime is outside your availability
+
+Recommendations (policy: fit-first):
+  1. Digital access buddy  [strong fit, confirmed]
+     Why: matches your interest in digital support (record says: 'digital, get online, everyday services'); one to one, as you asked; Wed evening is within your availability; online, which you said is fine.
+  2. Form-filling volunteer  [strong fit, UNCONFIRMED]
+     Why: matches your interest in digital support (record says: 'online forms'); one to one, as you asked; Thu evening is within your availability.
+     Coordinator to check: in person but distance not recorded, so can't confirm it's within 3 miles.
+  3. Digital skills facilitator  [viable fit, confirmed]
+     Why: matches your interest in digital support (record says: 'digital, smartphone'); group rather than one to one; Fri evening is within your availability; 1 mile, within your 3.
+  Feasible but not recommended: Youth reading mentor (viable fit, unconfirmed); Food parcel packer (weak fit)
+
+Comparison with simpler approaches:
+  Keyword search (shared words, no constraints):
+    1. Digital access buddy  - 3 shared word(s): digital, online, support
+    2. Digital skills facilitator  - 2 shared word(s): digital, skills
+    3. Form-filling volunteer  - 2 shared word(s): online, volunteer
+  Filter by time + mode + distance only (missing distance dropped, requirements ignored):
+    1. Digital access buddy  - online
+    2. Digital skills facilitator  - 1 mile
+    3. Food parcel packer  - 2 miles
+
+=== Case B ===
+  Hard constraints (structured input):
+    when: Mon, Tue, Wed, Thu, Fri / evening
+    how:  in person (in person: max 3 miles)
+    safeguarding clearance: unknown
+  Preferences (read from their words, derived):
+    activities: digital support (from: 'digital')
+    format: one to one
+
+All roles (checks: ok = met, ?? = can't confirm, NO = fails):
+  Digital skills facilitator   eligible     fit 0.60 (viable)    time:ok  distance:ok  requirement:ok
+  Food parcel packer           eligible     fit 0.00 (weak)      time:ok  distance:ok  requirement:ok
+  Form-filling volunteer       unconfirmed  fit 1.00 (strong)    time:ok  distance:??  requirement:ok
+  Youth reading mentor         unconfirmed  fit 0.40 (viable)    time:ok  distance:ok  requirement:??
+  Digital access buddy         excluded     not scored           time:ok  mode:NO  requirement:ok
+                               why: online only, and you need in person
+  Conversation partner         excluded     not scored           time:ok  distance:NO  requirement:ok
+                               why: 5 miles, beyond your 3
+  Community café host          excluded     not scored           time:NO  distance:ok  requirement:ok
+                               why: Tue daytime is outside your availability
+
+Recommendations (policy: fit-first):
+  1. Form-filling volunteer  [strong fit, UNCONFIRMED]
+     Why: matches your interest in digital support (record says: 'online forms'); one to one, as you asked; Thu evening is within your availability.
+     Coordinator to check: in person but distance not recorded, so can't confirm it's within 3 miles.
+  2. Digital skills facilitator  [viable fit, confirmed]
+     Why: matches your interest in digital support (record says: 'digital, smartphone'); group rather than one to one; Fri evening is within your availability; 1 mile, within your 3.
+  3. Youth reading mentor  [viable fit, UNCONFIRMED]
+     Why: doesn't involve digital support; one to one, as you asked; Thu evening is within your availability; 2 miles, within your 3.
+     Coordinator to check: needs verified safeguarding clearance; yours may not transfer to a new role.
+  Feasible but not recommended: Food parcel packer (weak fit)
+
+Comparison with simpler approaches:
+  Keyword search (shared words, no constraints):
+    1. Digital access buddy  - 3 shared word(s): digital, online, support
+    2. Digital skills facilitator  - 2 shared word(s): digital, skills
+    3. Form-filling volunteer  - 2 shared word(s): online, volunteer
+  Filter by time + mode + distance only (missing distance dropped, requirements ignored):
+    1. Digital skills facilitator  - 1 mile
+    2. Food parcel packer  - 2 miles
+    3. Youth reading mentor  - 2 miles
+
